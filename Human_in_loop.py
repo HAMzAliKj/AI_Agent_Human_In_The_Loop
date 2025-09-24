@@ -9,7 +9,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 # Load keys
 load_dotenv()
 llm = ChatGoogleGenerativeAI(model="gemini-1.5-flash")
-app = FirecrawlApp(api_key="fc-86c38c67c921438dad3d88ac843ad132")
+app = FirecrawlApp(api_key="PASTE API KEY")
 
 # Define state
 class MyFunc(TypedDict):
@@ -96,3 +96,4 @@ if st.session_state.state.get("summarized_data"):
             if st.session_state.state['user_feedback_text']:
                 st.session_state.state = collect_feedback(st.session_state.state)
                 st.rerun()
+
