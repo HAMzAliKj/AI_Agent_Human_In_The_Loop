@@ -1,6 +1,6 @@
-📝 AI Blog Summarizer with Feedback Loop (LANGGRAPH HUMAN IN THE LOOP)
-
 <img width="305" height="555" alt="FEEDBACK" src="https://github.com/user-attachments/assets/32376781-e11c-4dc8-9efe-b209a8e1611f" />
+
+📝 AI Blog Summarizer with Feedback Loop (LANGGRAPH HUMAN IN THE LOOP)
 
 
 This project is a human-in-the-loop AI summarization app built with Streamlit
